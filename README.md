@@ -1,30 +1,31 @@
 # Ninja Konoha — Client Resmi
 
-Unduh installer Ninja Konoha versi terbaru, jalankan, lalu ikuti wizard
-instalasi. Tidak perlu Flash Player atau Adobe AIR terpisah.
+## ⬇️ [Klik di sini untuk mengunduh Ninja Konoha (Windows)](https://github.com/luqman-v1/ninja-konoha-releases/releases/latest/download/NinjaKonoha-Setup-0.56.exe)
 
-## Unduh
+Tombol di atas langsung mengunduh installer versi terbaru. Jalankan file
+yang terunduh, lalu ikuti wizard instalasi sampai selesai. Tidak perlu
+Flash Player atau Adobe AIR terpisah.
 
-Versi terbaru selalu tersedia di halaman
-[Releases](../../releases/latest). Ambil file
-`NinjaKonoha-Setup-<versi>.exe` dari rilis terbaru.
+## Cara install
 
-Setiap rilis juga menyertakan `SHA256SUMS.txt` untuk memverifikasi file:
+1. Klik tombol unduh di atas dan tunggu unduhan selesai.
+2. Jalankan file `NinjaKonoha-Setup-...exe` yang terunduh (Windows 10/11
+   64-bit, RAM 4 GB, ruang disk 500 MB).
+3. Ikuti wizard instalasi sampai selesai.
+4. Buka Ninja Konoha dari shortcut di desktop.
+
+> **Bila muncul peringatan "Windows protected your PC":** klik
+> **More info**, lalu klik **Run anyway**. Ini normal untuk installer yang
+> belum ditandatangani sertifikat komersial.
+
+## Verifikasi file (opsional)
+
+Setiap rilis menyertakan `SHA256SUMS.txt` berisi checksum file installer,
+untuk memastikan file yang kamu unduh utuh dan tidak berubah di tengah jalan:
 
 ```bash
 sha256sum -c SHA256SUMS.txt
 ```
-
-## Instalasi
-
-1. Unduh `NinjaKonoha-Setup-<versi>.exe`.
-2. Jalankan installer-nya (Windows 10/11 64-bit, RAM 4 GB, ruang disk 500 MB).
-3. Buka Ninja Konoha dari shortcut desktop yang dibuat installer.
-
-> **Catatan SmartScreen:** installer belum ditandatangani sertifikat komersial,
-> jadi Windows mungkin menampilkan peringatan "Windows protected your PC".
-> Klik **More info → Run anyway**. Checksum di atas bisa dipakai untuk
-> memastikan file yang kamu unduh utuh dan tidak berubah di tengah jalan.
 
 ## Versi
 
@@ -32,5 +33,5 @@ sha256sum -c SHA256SUMS.txt
 | --- | --- | --- |
 | 0.56.0 | 2026-12-30 | Rilis pertama |
 
-Update berikutnya diumumkan lewat rilis terbaru di halaman ini —
-cukup unduh installer versi terbaru dan timpa instalasi sebelumnya.
+Ada update? Cukup klik tombol unduh di atas lagi untuk versi terbaru,
+lalu timpa instalasi sebelumnya.
